@@ -1,0 +1,6 @@
+{
+  "name": "OnlyCodes",
+  "description": "Simple, permanent QR code generator with an Apple-inspired light interface and switchable backend storage.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
